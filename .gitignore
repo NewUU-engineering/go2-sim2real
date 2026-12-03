@@ -1,0 +1,17 @@
+# Third-party code and builds: cloned or built inside the workspace, never committed
+rl_sar/
+unitree_mujoco/
+unitree_sdk2/
+unitree_sdk2_python/
+cyclonedds/
+.venv/
+__pycache__/
+*.pyc
+
+# Live outputs: copy the runs you want to keep into results/ before committing.
+# The leading / limits each rule to the top folder, so results/.../runs/ and
+# results/.../comparisons/ (the committed results) are kept.
+/runs/
+/comparisons/
+/joint_level/logs/
+/joint_level/report_*/

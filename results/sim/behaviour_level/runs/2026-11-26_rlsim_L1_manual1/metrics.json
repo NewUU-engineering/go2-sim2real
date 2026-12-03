@@ -1,0 +1,12 @@
+{
+  "run": "2026-11-26_rlsim_L1_manual1",
+  "duration_s": 37.8,
+  "has_dds_log": false,
+  "torque_source": "tau_cal (computed PD torque)",
+  "joint_tracking_rmse_rad": 0.1389641093071401,
+  "joint_tracking_rmse_moving_rad": 0.13684619560945185,
+  "torque_rms_Nm": 5.34463477263432,
+  "torque_peak_Nm": 22.6136,
+  "mech_power_moving_W": 13.900324680775286,
+  "stride_freq_Hz": 0.975686202174654
+}

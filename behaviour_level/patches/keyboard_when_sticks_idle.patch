@@ -1,0 +1,43 @@
+diff --git a/src/rl_sar/src/rl_real_go2.cpp b/src/rl_sar/src/rl_real_go2.cpp
+index 33f6feb..bcea6bb 100644
+--- a/src/rl_sar/src/rl_real_go2.cpp
++++ b/src/rl_sar/src/rl_real_go2.cpp
+@@ -4,6 +4,7 @@
+  */
+
+ #include "rl_real_go2.hpp"
++#include <cmath>
+
+ RL_Real::RL_Real(int argc, char **argv)
+ {
+@@ -141,9 +142,27 @@ void RL_Real::GetState(RobotState<float> *state)
+     if (this->unitree_joy.components.R1 && this->unitree_joy.components.right) this->control.SetGamepad(Input::Gamepad::RB_DPadRight);
+     if (this->unitree_joy.components.L1 && this->unitree_joy.components.R1) this->control.SetGamepad(Input::Gamepad::LB_RB);
+
+-    this->control.x = this->joystick.ly();
+-    this->control.y = -this->joystick.lx();
+-    this->control.yaw = -this->joystick.rx();
++    // Use the remote's sticks only while someone moves them; when they are centered,
++    // keep the keyboard commands (otherwise W/S/Q/E are reset to 0 every control cycle).
++    // When the sticks are released, the commands go back to 0 once, so the robot stops.
++    static bool sticks_were_active = false;
++    const float stick_deadband = 0.05f;
++    const bool sticks_active = std::fabs(this->joystick.ly()) > stick_deadband ||
++                               std::fabs(this->joystick.lx()) > stick_deadband ||
++                               std::fabs(this->joystick.rx()) > stick_deadband;
++    if (sticks_active)
++    {
++        this->control.x = this->joystick.ly();
++        this->control.y = -this->joystick.lx();
++        this->control.yaw = -this->joystick.rx();
++    }
++    else if (sticks_were_active)
++    {
++        this->control.x = 0.0f;
++        this->control.y = 0.0f;
++        this->control.yaw = 0.0f;
++    }
++    sticks_were_active = sticks_active;
+
+     state->imu.quaternion[0] = this->unitree_low_state.imu_state().quaternion()[0]; // w
+     state->imu.quaternion[1] = this->unitree_low_state.imu_state().quaternion()[1]; // x

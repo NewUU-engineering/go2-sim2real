@@ -1,0 +1,44 @@
+diff --git a/src/rl_sar/CMakeLists.txt b/src/rl_sar/CMakeLists.txt
+index b3995fe..ebd9d15 100644
+--- a/src/rl_sar/CMakeLists.txt
++++ b/src/rl_sar/CMakeLists.txt
+@@ -793,3 +793,4 @@ if(USE_MUJOCO)
+     message(STATUS "MuJoCo: Enabled")
+ endif()
+ message(STATUS "========================================")
++add_compile_definitions(CSV_LOGGER)
+diff --git a/src/rl_sar/library/core/rl_sdk/rl_sdk.cpp b/src/rl_sar/library/core/rl_sdk/rl_sdk.cpp
+index de7c732..7092543 100644
+--- a/src/rl_sar/library/core/rl_sdk/rl_sdk.cpp
++++ b/src/rl_sar/library/core/rl_sdk/rl_sdk.cpp
+@@ -507,6 +507,7 @@ void RL::CSVInit(std::string robot_path)
+     for(int i = 0; i < this->params.Get<int>("num_of_dofs"); ++i) { file << "joint_pos_" << i << ","; }
+     for(int i = 0; i < this->params.Get<int>("num_of_dofs"); ++i) { file << "joint_pos_target_" << i << ","; }
+     for(int i = 0; i < this->params.Get<int>("num_of_dofs"); ++i) { file << "joint_vel_" << i << ","; }
++    file << "timestamp_ms,cmd_x,cmd_y,cmd_yaw,";
+
+     file << std::endl;
+
+@@ -522,6 +523,10 @@ void RL::CSVLogger(const std::vector<float>& torque, const std::vector<float>& t
+     for(int i = 0; i < this->params.Get<int>("num_of_dofs"); ++i) { file << joint_pos[i] << ","; }
+     for(int i = 0; i < this->params.Get<int>("num_of_dofs"); ++i) { file << joint_pos_target[i] << ","; }
+     for(int i = 0; i < this->params.Get<int>("num_of_dofs"); ++i) { file << joint_vel[i] << ","; }
++
++    auto now = std::chrono::steady_clock::now();
++    auto ms = std::chrono::duration_cast<std::chrono::milliseconds>(now.time_since_epoch()).count();
++    file << ms << "," << this->control.x << "," << this->control.y << "," << this->control.yaw << ",";
+
+     file << std::endl;
+
+diff --git a/src/rl_sar/library/core/rl_sdk/rl_sdk.hpp b/src/rl_sar/library/core/rl_sdk/rl_sdk.hpp
+index 1945a3e..95ac5fb 100644
+--- a/src/rl_sar/library/core/rl_sdk/rl_sdk.hpp
++++ b/src/rl_sar/library/core/rl_sdk/rl_sdk.hpp
+@@ -16,6 +16,7 @@
+ #include <memory>
+ #include <fstream>
+ #include <mutex>
++#include <chrono>
+
+ #include <yaml-cpp/yaml.h>
+ #include "fsm.hpp"

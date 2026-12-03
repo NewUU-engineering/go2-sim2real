@@ -1,0 +1,20 @@
+{
+  "run": "2026-11-30_real_L1test_s04",
+  "duration_s": 38.5,
+  "has_dds_log": true,
+  "torque_source": "tau_est (measured)",
+  "joint_tracking_rmse_rad": 0.16645552995952342,
+  "joint_tracking_rmse_moving_rad": 0.1772234871458027,
+  "torque_rms_Nm": 7.118572715618348,
+  "torque_peak_Nm": 26.7895,
+  "mech_power_moving_W": 16.366502081736108,
+  "stride_freq_Hz": 1.1159479215246115,
+  "dds_time_base": "tick (robot clock); logger delay median 0.002 s, max 0.01 s; aligned to rl_sar joints: shifted +0.01 s (match error 0.001 rad)",
+  "logger_delay_max_s": 0.005100000000311411,
+  "has_base_velocity": false,
+  "yaw_rate_tracking_rmse_radps": 0.2171738028137802,
+  "falls": 0,
+  "max_abs_roll_deg": 4.377007796561914,
+  "max_abs_pitch_deg": 3.515534134702704,
+  "duty_factor": 0.8966037735849056
+}

@@ -1,0 +1,9 @@
+direction,command_mps,trial,time_2m_s,source
+forward,0.3,1,8.66,stopwatch
+forward,0.3,2,8.33,stopwatch
+forward,0.3,3,8.15,stopwatch
+forward,0.3,4,9.30,stopwatch
+backward,-0.3,1,11.37,stopwatch
+backward,-0.3,2,11.77,stopwatch
+backward,-0.3,3,11.40,stopwatch
+backward,-0.3,4,12.10,stopwatch

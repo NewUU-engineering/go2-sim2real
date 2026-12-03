@@ -1,0 +1,32 @@
+{
+  "hip": {
+    "delay_ms": 2,
+    "damping": 0.2,
+    "armature": 0.005,
+    "frictionloss": 0.15
+  },
+  "thigh": {
+    "delay_ms": 2,
+    "damping": 0.2,
+    "armature": 0.005,
+    "frictionloss": 0.15
+  },
+  "calf": {
+    "delay_ms": 10,
+    "damping": 0,
+    "armature": 0.01,
+    "frictionloss": 0.5
+  },
+  "fitted_on": "../results/real/joint_level/logs/real_FR_20261130_184554.csv.gz",
+  "scene": "~/go2-sim2real/unitree_mujoco/unitree_robots/go2/scene_hung.xml",
+  "gap_before_rad": {
+    "hip": 0.0050099663256116395,
+    "thigh": 0.004389079687662303,
+    "calf": 0.014124586533817459
+  },
+  "gap_after_rad": {
+    "hip": 0.0036657525256780115,
+    "thigh": 0.0029260107608617605,
+    "calf": 0.006497644835914768
+  }
+}

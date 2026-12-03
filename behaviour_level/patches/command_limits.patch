@@ -1,0 +1,16 @@
+diff --git a/src/rl_sar/library/core/rl_sdk/rl_sdk.cpp b/src/rl_sar/library/core/rl_sdk/rl_sdk.cpp
+index 2c34626..400cc76 100644
+--- a/src/rl_sar/library/core/rl_sdk/rl_sdk.cpp
++++ b/src/rl_sar/library/core/rl_sdk/rl_sdk.cpp
+@@ -59,6 +59,11 @@ void RL::StateController(const RobotState<float>* state, RobotCommand<float>* co
+         this->control.navigation_mode = !this->control.navigation_mode;
+         std::cout << std::endl << LOGGER::INFO << "Navigation mode: " << (this->control.navigation_mode ? "ON" : "OFF") << std::endl;
+     }
++
++    // Safety cap for the sim2real tests (L1 limits): keyboard presses add up with no limit otherwise.
++    this->control.x = std::max(-0.3f, std::min(0.3f, this->control.x));
++    this->control.y = std::max(-0.3f, std::min(0.3f, this->control.y));
++    this->control.yaw = std::max(-0.5f, std::min(0.5f, this->control.yaw));
+ }
+
+ std::vector<float> RL::ComputeObservation()

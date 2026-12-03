@@ -1,0 +1,21 @@
+{
+  "run": "2026-11-28_um_L1_run2",
+  "duration_s": 37.6,
+  "has_dds_log": true,
+  "torque_source": "tau_est (measured)",
+  "joint_tracking_rmse_rad": 0.14337937305631962,
+  "joint_tracking_rmse_moving_rad": 0.14708725396383848,
+  "torque_rms_Nm": 5.457877653026842,
+  "torque_peak_Nm": 30.5404,
+  "mech_power_moving_W": 16.656166257345635,
+  "stride_freq_Hz": 0.9419743782967502,
+  "dds_time_base": "tick (robot clock); logger delay median 2.508 s, max 6.71 s",
+  "logger_delay_max_s": 5.9880999999995765,
+  "has_base_velocity": true,
+  "vx_tracking_rmse_mps": 0.06936235351872878,
+  "yaw_rate_tracking_rmse_radps": 0.2667906994932974,
+  "falls": 0,
+  "max_abs_roll_deg": 5.284238618269112,
+  "max_abs_pitch_deg": 5.626342893053391,
+  "duty_factor": "n/a (no foot-force data: simulator)"
+}

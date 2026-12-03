@@ -1,0 +1,385 @@
+test,metric,sim
+FR_hip/step+,tracking RMS (rad),0.03388570450628943
+FR_hip/step+,torque RMS (N*m),1.2109075398954114
+FR_hip/step+,mean |power| (W),0.3818223041196354
+FR_hip/step+,rise time (ms),48.00000000000004
+FR_hip/step+,overshoot (%),19.326528289912503
+FR_hip/step+,final error (rad),0.02280331788079469
+FR_hip/step-,tracking RMS (rad),0.04589446005622392
+FR_hip/step-,torque RMS (N*m),1.5392106980959137
+FR_hip/step-,mean |power| (W),0.3747768387079454
+FR_hip/step-,rise time (ms),48.00000000000004
+FR_hip/step-,overshoot (%),19.178158644093557
+FR_hip/step-,final error (rad),0.0321857086092715
+FR_hip/sine_0.5Hz,tracking RMS (rad),0.031177314377136413
+FR_hip/sine_0.5Hz,torque RMS (N*m),1.136645551155282
+FR_hip/sine_0.5Hz,mean |power| (W),0.31716813409503364
+FR_hip/sine_0.5Hz,amplitude ratio,0.9789437922867316
+FR_hip/sine_0.5Hz,delay (ms),41.22711790203393
+FR_hip/sine_1Hz,tracking RMS (rad),0.036520350335939394
+FR_hip/sine_1Hz,torque RMS (N*m),1.1406340943566646
+FR_hip/sine_1Hz,mean |power| (W),0.6369730450503092
+FR_hip/sine_1Hz,amplitude ratio,0.9966250459946226
+FR_hip/sine_1Hz,delay (ms),35.22318114967035
+FR_hip/sine_2Hz,tracking RMS (rad),0.054813840468649344
+FR_hip/sine_2Hz,torque RMS (N*m),1.300185207947646
+FR_hip/sine_2Hz,mean |power| (W),1.3496387610250475
+FR_hip/sine_2Hz,amplitude ratio,1.060145731788135
+FR_hip/sine_2Hz,delay (ms),34.23433693008122
+FR_hip/sine_4Hz,tracking RMS (rad),0.12298208832154896
+FR_hip/sine_4Hz,torque RMS (N*m),3.1871952816496476
+FR_hip/sine_4Hz,mean |power| (W),6.3666009702165045
+FR_hip/sine_4Hz,amplitude ratio,1.2030151758101872
+FR_hip/sine_4Hz,delay (ms),43.273975359930624
+FR_thigh/step+,tracking RMS (rad),0.032820835992379394
+FR_thigh/step+,torque RMS (N*m),0.9580114840192506
+FR_thigh/step+,mean |power| (W),0.31141895109968537
+FR_thigh/step+,rise time (ms),48.00000000000182
+FR_thigh/step+,overshoot (%),16.035923352115876
+FR_thigh/step+,final error (rad),-0.014500093333333353
+FR_thigh/step-,tracking RMS (rad),0.027419781131487294
+FR_thigh/step-,torque RMS (N*m),0.7941414935589308
+FR_thigh/step-,mean |power| (W),0.31710315455420973
+FR_thigh/step-,rise time (ms),48.00000000000182
+FR_thigh/step-,overshoot (%),16.323659464860675
+FR_thigh/step-,final error (rad),-0.006104733333333279
+FR_thigh/sine_0.5Hz,tracking RMS (rad),0.017378401185216472
+FR_thigh/sine_0.5Hz,torque RMS (N*m),0.4800130730905934
+FR_thigh/sine_0.5Hz,mean |power| (W),0.11859693846211493
+FR_thigh/sine_0.5Hz,amplitude ratio,0.9758577286016868
+FR_thigh/sine_0.5Hz,delay (ms),41.09812250263344
+FR_thigh/sine_1Hz,tracking RMS (rad),0.02556702324569679
+FR_thigh/sine_1Hz,torque RMS (N*m),0.5066237826807042
+FR_thigh/sine_1Hz,mean |power| (W),0.24102393840604663
+FR_thigh/sine_1Hz,amplitude ratio,0.9903427135856128
+FR_thigh/sine_1Hz,delay (ms),35.00337082637932
+FR_thigh/sine_2Hz,tracking RMS (rad),0.04685843882715258
+FR_thigh/sine_2Hz,torque RMS (N*m),0.7787136583545111
+FR_thigh/sine_2Hz,mean |power| (W),0.7057890061344192
+FR_thigh/sine_2Hz,amplitude ratio,1.041678138579215
+FR_thigh/sine_2Hz,delay (ms),33.686808919432
+FR_thigh/sine_4Hz,tracking RMS (rad),0.11119073507052644
+FR_thigh/sine_4Hz,torque RMS (N*m),2.6258623877599265
+FR_thigh/sine_4Hz,mean |power| (W),5.0105215973982595
+FR_thigh/sine_4Hz,amplitude ratio,1.1507608684289414
+FR_thigh/sine_4Hz,delay (ms),40.93741287330531
+FR_calf/step+,tracking RMS (rad),0.02388699903852861
+FR_calf/step+,torque RMS (N*m),0.5485833205601998
+FR_calf/step+,mean |power| (W),0.20127042611136317
+FR_calf/step+,rise time (ms),45.999999999999375
+FR_calf/step+,overshoot (%),2.5142645858215795
+FR_calf/step+,final error (rad),0.004472450331125755
+FR_calf/step-,tracking RMS (rad),0.025747852591365087
+FR_calf/step-,torque RMS (N*m),0.570495950541408
+FR_calf/step-,mean |power| (W),0.19845733968596546
+FR_calf/step-,rise time (ms),45.999999999999375
+FR_calf/step-,overshoot (%),2.81683189873585
+FR_calf/step-,final error (rad),0.006675761589404194
+FR_calf/sine_0.5Hz,tracking RMS (rad),0.014953158754368033
+FR_calf/sine_0.5Hz,torque RMS (N*m),0.31371284828687485
+FR_calf/sine_0.5Hz,mean |power| (W),0.06673338480318465
+FR_calf/sine_0.5Hz,amplitude ratio,0.985308137876964
+FR_calf/sine_0.5Hz,delay (ms),41.362380276954205
+FR_calf/sine_1Hz,tracking RMS (rad),0.023699885815477398
+FR_calf/sine_1Hz,torque RMS (N*m),0.3337649089430304
+FR_calf/sine_1Hz,mean |power| (W),0.1524214849926626
+FR_calf/sine_1Hz,amplitude ratio,0.9852531326032772
+FR_calf/sine_1Hz,delay (ms),34.86110408372179
+FR_calf/sine_2Hz,tracking RMS (rad),0.04206834908217816
+FR_calf/sine_2Hz,torque RMS (N*m),0.4477786012781198
+FR_calf/sine_2Hz,mean |power| (W),0.4256751698211714
+FR_calf/sine_2Hz,amplitude ratio,0.9843063788741196
+FR_calf/sine_2Hz,delay (ms),31.977892313689274
+FR_calf/sine_4Hz,tracking RMS (rad),0.08051527703672141
+FR_calf/sine_4Hz,torque RMS (N*m),1.1137431544064675
+FR_calf/sine_4Hz,mean |power| (W),1.8375384248076236
+FR_calf/sine_4Hz,amplitude ratio,0.9544209118112987
+FR_calf/sine_4Hz,delay (ms),32.042390441637785
+FL_hip/step+,tracking RMS (rad),0.04574103312018753
+FL_hip/step+,torque RMS (N*m),1.53523345697198
+FL_hip/step+,mean |power| (W),0.37033103039501875
+FL_hip/step+,rise time (ms),47.99999999998761
+FL_hip/step+,overshoot (%),19.15411321032121
+FL_hip/step+,final error (rad),-0.03215836666666666
+FL_hip/step-,tracking RMS (rad),0.03400199510010581
+FL_hip/step-,torque RMS (N*m),1.2133658900475304
+FL_hip/step-,mean |power| (W),0.38661674133419244
+FL_hip/step-,rise time (ms),47.99999999998761
+FL_hip/step-,overshoot (%),19.350946944879865
+FL_hip/step-,final error (rad),-0.02277646666666666
+FL_hip/sine_0.5Hz,tracking RMS (rad),0.031164205018276613
+FL_hip/sine_0.5Hz,torque RMS (N*m),1.1416953560715972
+FL_hip/sine_0.5Hz,mean |power| (W),0.31731101098726466
+FL_hip/sine_0.5Hz,amplitude ratio,0.9786341520015873
+FL_hip/sine_0.5Hz,delay (ms),41.15809911739612
+FL_hip/sine_1Hz,tracking RMS (rad),0.03650888532751456
+FL_hip/sine_1Hz,torque RMS (N*m),1.1613568660336455
+FL_hip/sine_1Hz,mean |power| (W),0.6428729537699037
+FL_hip/sine_1Hz,amplitude ratio,0.9963024432081173
+FL_hip/sine_1Hz,delay (ms),35.15606427594274
+FL_hip/sine_2Hz,tracking RMS (rad),0.05472920622999214
+FL_hip/sine_2Hz,torque RMS (N*m),1.3554917821776826
+FL_hip/sine_2Hz,mean |power| (W),1.38051947544526
+FL_hip/sine_2Hz,amplitude ratio,1.0601458837330393
+FL_hip/sine_2Hz,delay (ms),34.23433496627353
+FL_hip/sine_4Hz,tracking RMS (rad),0.12241279688113516
+FL_hip/sine_4Hz,torque RMS (N*m),3.2082694993541336
+FL_hip/sine_4Hz,mean |power| (W),6.362392662905934
+FL_hip/sine_4Hz,amplitude ratio,1.203015843778711
+FL_hip/sine_4Hz,delay (ms),43.27397956957307
+FL_thigh/step+,tracking RMS (rad),0.03279372657979978
+FL_thigh/step+,torque RMS (N*m),0.9573662696351044
+FL_thigh/step+,mean |power| (W),0.3107571167094214
+FL_thigh/step+,rise time (ms),48.00000000000182
+FL_thigh/step+,overshoot (%),16.038431049675374
+FL_thigh/step+,final error (rad),-0.014497733333333596
+FL_thigh/step-,tracking RMS (rad),0.027419781131487294
+FL_thigh/step-,torque RMS (N*m),0.7941413521174112
+FL_thigh/step-,mean |power| (W),0.3171032004726507
+FL_thigh/step-,rise time (ms),48.00000000000182
+FL_thigh/step-,overshoot (%),16.32365613078184
+FL_thigh/step-,final error (rad),-0.006104733333333279
+FL_thigh/sine_0.5Hz,tracking RMS (rad),0.017378401185216472
+FL_thigh/sine_0.5Hz,torque RMS (N*m),0.4800130730905934
+FL_thigh/sine_0.5Hz,mean |power| (W),0.11859693846211493
+FL_thigh/sine_0.5Hz,amplitude ratio,0.9758577286016874
+FL_thigh/sine_0.5Hz,delay (ms),41.09812250263386
+FL_thigh/sine_1Hz,tracking RMS (rad),0.02556702324569679
+FL_thigh/sine_1Hz,torque RMS (N*m),0.5066237826807042
+FL_thigh/sine_1Hz,mean |power| (W),0.24102393840604663
+FL_thigh/sine_1Hz,amplitude ratio,0.9903427135856124
+FL_thigh/sine_1Hz,delay (ms),35.00337082637903
+FL_thigh/sine_2Hz,tracking RMS (rad),0.04685843882715258
+FL_thigh/sine_2Hz,torque RMS (N*m),0.7787136583545111
+FL_thigh/sine_2Hz,mean |power| (W),0.7057890061344192
+FL_thigh/sine_2Hz,amplitude ratio,1.0416781385792149
+FL_thigh/sine_2Hz,delay (ms),33.686808919431826
+FL_thigh/sine_4Hz,tracking RMS (rad),0.11119073507052644
+FL_thigh/sine_4Hz,torque RMS (N*m),2.6258623877599265
+FL_thigh/sine_4Hz,mean |power| (W),5.0105215973982595
+FL_thigh/sine_4Hz,amplitude ratio,1.150760868428985
+FL_thigh/sine_4Hz,delay (ms),40.937412873306336
+FL_calf/step+,tracking RMS (rad),0.02388699903852861
+FL_calf/step+,torque RMS (N*m),0.5485833205601998
+FL_calf/step+,mean |power| (W),0.20127042611136317
+FL_calf/step+,rise time (ms),45.99999999999227
+FL_calf/step+,overshoot (%),2.514462460657474
+FL_calf/step+,final error (rad),0.004472066666666885
+FL_calf/step-,tracking RMS (rad),0.025747852591365087
+FL_calf/step-,torque RMS (N*m),0.570495950541408
+FL_calf/step-,mean |power| (W),0.19845733968596546
+FL_calf/step-,rise time (ms),45.99999999999227
+FL_calf/step-,overshoot (%),2.8170588057629287
+FL_calf/step-,final error (rad),0.006676200000000243
+FL_calf/sine_0.5Hz,tracking RMS (rad),0.014953158754368033
+FL_calf/sine_0.5Hz,torque RMS (N*m),0.31371284828687485
+FL_calf/sine_0.5Hz,mean |power| (W),0.06673338480318465
+FL_calf/sine_0.5Hz,amplitude ratio,0.9853081378769607
+FL_calf/sine_0.5Hz,delay (ms),41.36238027695378
+FL_calf/sine_1Hz,tracking RMS (rad),0.023699885815477398
+FL_calf/sine_1Hz,torque RMS (N*m),0.3337649089430304
+FL_calf/sine_1Hz,mean |power| (W),0.1524214849926626
+FL_calf/sine_1Hz,amplitude ratio,0.9852531326032742
+FL_calf/sine_1Hz,delay (ms),34.861104083721294
+FL_calf/sine_2Hz,tracking RMS (rad),0.04206834908217816
+FL_calf/sine_2Hz,torque RMS (N*m),0.4477786012781198
+FL_calf/sine_2Hz,mean |power| (W),0.4256751698211714
+FL_calf/sine_2Hz,amplitude ratio,0.9843063788741243
+FL_calf/sine_2Hz,delay (ms),31.977892313689274
+FL_calf/sine_4Hz,tracking RMS (rad),0.08051527703672141
+FL_calf/sine_4Hz,torque RMS (N*m),1.1137431544064675
+FL_calf/sine_4Hz,mean |power| (W),1.8375384248076236
+FL_calf/sine_4Hz,amplitude ratio,0.9544209118112608
+FL_calf/sine_4Hz,delay (ms),32.04239044163543
+RR_hip/step+,tracking RMS (rad),0.03408622195558929
+RR_hip/step+,torque RMS (N*m),1.2194816043799168
+RR_hip/step+,mean |power| (W),0.3668657557848421
+RR_hip/step+,rise time (ms),46.00000000002069
+RR_hip/step+,overshoot (%),17.30573992594211
+RR_hip/step+,final error (rad),0.023630403973509934
+RR_hip/step-,tracking RMS (rad),0.044532602181082265
+RR_hip/step-,torque RMS (N*m),1.475658495406027
+RR_hip/step-,mean |power| (W),0.3563901788899036
+RR_hip/step-,rise time (ms),48.00000000000182
+RR_hip/step-,overshoot (%),17.1187337217944
+RR_hip/step-,final error (rad),0.030968006622516586
+RR_hip/sine_0.5Hz,tracking RMS (rad),0.031023516111280326
+RR_hip/sine_0.5Hz,torque RMS (N*m),1.1296293506463746
+RR_hip/sine_0.5Hz,mean |power| (W),0.31568530500762004
+RR_hip/sine_0.5Hz,amplitude ratio,0.9805582054929726
+RR_hip/sine_0.5Hz,delay (ms),41.26927437708688
+RR_hip/sine_1Hz,tracking RMS (rad),0.03636849740175849
+RR_hip/sine_1Hz,torque RMS (N*m),1.1337915542618355
+RR_hip/sine_1Hz,mean |power| (W),0.6333373055700872
+RR_hip/sine_1Hz,amplitude ratio,0.9961939649931875
+RR_hip/sine_1Hz,delay (ms),35.20935456457368
+RR_hip/sine_2Hz,tracking RMS (rad),0.05413995360263823
+RR_hip/sine_2Hz,torque RMS (N*m),1.2745939124147463
+RR_hip/sine_2Hz,mean |power| (W),1.3297800949584662
+RR_hip/sine_2Hz,amplitude ratio,1.0514783225440376
+RR_hip/sine_2Hz,delay (ms),33.97591752401701
+RR_hip/sine_4Hz,tracking RMS (rad),0.11757740293367387
+RR_hip/sine_4Hz,torque RMS (N*m),2.9429756460590686
+RR_hip/sine_4Hz,mean |power| (W),5.741579734281027
+RR_hip/sine_4Hz,amplitude ratio,1.1706927012513713
+RR_hip/sine_4Hz,delay (ms),41.78021675629235
+RR_thigh/step+,tracking RMS (rad),0.03478917959814514
+RR_thigh/step+,torque RMS (N*m),1.041166861282212
+RR_thigh/step+,mean |power| (W),0.3155934573091694
+RR_thigh/step+,rise time (ms),48.00000000000182
+RR_thigh/step+,overshoot (%),15.723652537059163
+RR_thigh/step+,final error (rad),-0.01772562913907305
+RR_thigh/step-,tracking RMS (rad),0.028140105831831328
+RR_thigh/step-,torque RMS (N*m),0.8584829545543141
+RR_thigh/step-,mean |power| (W),0.3232591760593796
+RR_thigh/step-,rise time (ms),48.00000000000182
+RR_thigh/step-,overshoot (%),16.11894027970735
+RR_thigh/step-,final error (rad),-0.010354966887417216
+RR_thigh/sine_0.5Hz,tracking RMS (rad),0.019895004479223762
+RR_thigh/sine_0.5Hz,torque RMS (N*m),0.616839536157634
+RR_thigh/sine_0.5Hz,mean |power| (W),0.1621179857487637
+RR_thigh/sine_0.5Hz,amplitude ratio,0.9781816598888073
+RR_thigh/sine_0.5Hz,delay (ms),41.16051411960989
+RR_thigh/sine_1Hz,tracking RMS (rad),0.027393132593638625
+RR_thigh/sine_1Hz,torque RMS (N*m),0.6415110732918728
+RR_thigh/sine_1Hz,mean |power| (W),0.3286104670491522
+RR_thigh/sine_1Hz,amplitude ratio,0.9926801683825991
+RR_thigh/sine_1Hz,delay (ms),35.06575715791284
+RR_thigh/sine_2Hz,tracking RMS (rad),0.04799742914553862
+RR_thigh/sine_2Hz,torque RMS (N*m),0.8820810102740823
+RR_thigh/sine_2Hz,mean |power| (W),0.8157910504083578
+RR_thigh/sine_2Hz,amplitude ratio,1.0440627642954043
+RR_thigh/sine_2Hz,delay (ms),33.75899663914369
+RR_thigh/sine_4Hz,tracking RMS (rad),0.11194395824105918
+RR_thigh/sine_4Hz,torque RMS (N*m),2.6690336989901895
+RR_thigh/sine_4Hz,mean |power| (W),5.080104093454256
+RR_thigh/sine_4Hz,amplitude ratio,1.1493952616692604
+RR_thigh/sine_4Hz,delay (ms),41.14858809357624
+RR_calf/step+,tracking RMS (rad),0.023827654619510218
+RR_calf/step+,torque RMS (N*m),0.5307663138685345
+RR_calf/step+,mean |power| (W),0.19988777624887522
+RR_calf/step+,rise time (ms),46.00000000002069
+RR_calf/step+,overshoot (%),2.546022508822454
+RR_calf/step+,final error (rad),0.003013509933774694
+RR_calf/step-,tracking RMS (rad),0.025333808549051588
+RR_calf/step-,torque RMS (N*m),0.5532025187990359
+RR_calf/step-,mean |power| (W),0.19840102009116078
+RR_calf/step-,rise time (ms),46.00000000002069
+RR_calf/step-,overshoot (%),2.868118179204515
+RR_calf/step-,final error (rad),0.005601390728477096
+RR_calf/sine_0.5Hz,tracking RMS (rad),0.014506631449099406
+RR_calf/sine_0.5Hz,torque RMS (N*m),0.27940645946598924
+RR_calf/sine_0.5Hz,mean |power| (W),0.06544930144739945
+RR_calf/sine_0.5Hz,amplitude ratio,0.9843417397644988
+RR_calf/sine_0.5Hz,delay (ms),41.335042515589805
+RR_calf/sine_1Hz,tracking RMS (rad),0.023395665796609993
+RR_calf/sine_1Hz,torque RMS (N*m),0.3013947963787967
+RR_calf/sine_1Hz,mean |power| (W),0.14722913901634666
+RR_calf/sine_1Hz,amplitude ratio,0.9843012907767026
+RR_calf/sine_1Hz,delay (ms),34.83315356782807
+RR_calf/sine_2Hz,tracking RMS (rad),0.041852116815042945
+RR_calf/sine_2Hz,torque RMS (N*m),0.42289133582187294
+RR_calf/sine_2Hz,mean |power| (W),0.4042098748564021
+RR_calf/sine_2Hz,amplitude ratio,0.9834130227920855
+RR_calf/sine_2Hz,delay (ms),31.950935797253695
+RR_calf/sine_4Hz,tracking RMS (rad),0.0803216937477043
+RR_calf/sine_4Hz,torque RMS (N*m),1.1002753330057786
+RR_calf/sine_4Hz,mean |power| (W),1.8128662520431926
+RR_calf/sine_4Hz,amplitude ratio,0.9538625373567278
+RR_calf/sine_4Hz,delay (ms),32.0082504862246
+RL_hip/step+,tracking RMS (rad),0.04446987139060826
+RL_hip/step+,torque RMS (N*m),1.4742802779970958
+RL_hip/step+,mean |power| (W),0.35458994035033636
+RL_hip/step+,rise time (ms),48.00000000000182
+RL_hip/step+,overshoot (%),17.125825283352402
+RL_hip/step+,final error (rad),-0.03095970198675496
+RL_hip/step-,tracking RMS (rad),0.03413310851311695
+RL_hip/step-,torque RMS (N*m),1.2203216605104388
+RL_hip/step-,mean |power| (W),0.3689422447366435
+RL_hip/step-,rise time (ms),46.00000000002069
+RL_hip/step-,overshoot (%),17.314679080936713
+RL_hip/step-,final error (rad),-0.02361714569536426
+RL_hip/sine_0.5Hz,tracking RMS (rad),0.03099286395455342
+RL_hip/sine_0.5Hz,torque RMS (N*m),1.1341503819662466
+RL_hip/sine_0.5Hz,mean |power| (W),0.31566044123257175
+RL_hip/sine_0.5Hz,amplitude ratio,0.9802498033718975
+RL_hip/sine_0.5Hz,delay (ms),41.200549684461926
+RL_hip/sine_1Hz,tracking RMS (rad),0.03632959118185714
+RL_hip/sine_1Hz,torque RMS (N*m),1.1530109843283614
+RL_hip/sine_1Hz,mean |power| (W),0.6383387114982905
+RL_hip/sine_1Hz,amplitude ratio,0.9958754468259188
+RL_hip/sine_1Hz,delay (ms),35.143673434037844
+RL_hip/sine_2Hz,tracking RMS (rad),0.053993937228139
+RL_hip/sine_2Hz,torque RMS (N*m),1.3259017695413802
+RL_hip/sine_2Hz,mean |power| (W),1.3572697378286642
+RL_hip/sine_2Hz,amplitude ratio,1.0514785460534473
+RL_hip/sine_2Hz,delay (ms),33.975911736012996
+RL_hip/sine_4Hz,tracking RMS (rad),0.11701013419049652
+RL_hip/sine_4Hz,torque RMS (N*m),2.964777363708482
+RL_hip/sine_4Hz,mean |power| (W),5.735943517109776
+RL_hip/sine_4Hz,amplitude ratio,1.1706935515583117
+RL_hip/sine_4Hz,delay (ms),41.780182654844886
+RL_thigh/step+,tracking RMS (rad),0.03468187682332082
+RL_thigh/step+,torque RMS (N*m),1.038462103782875
+RL_thigh/step+,mean |power| (W),0.31294039971415855
+RL_thigh/step+,rise time (ms),48.00000000000182
+RL_thigh/step+,overshoot (%),15.709270459865188
+RL_thigh/step+,final error (rad),-0.017717417218542808
+RL_thigh/step-,tracking RMS (rad),0.028140105344958005
+RL_thigh/step-,torque RMS (N*m),0.8584832805138228
+RL_thigh/step-,mean |power| (W),0.32325953030073007
+RL_thigh/step-,rise time (ms),48.00000000000182
+RL_thigh/step-,overshoot (%),16.11893206406052
+RL_thigh/step-,final error (rad),-0.010354966887417216
+RL_thigh/sine_0.5Hz,tracking RMS (rad),0.019895004479223762
+RL_thigh/sine_0.5Hz,torque RMS (N*m),0.616839536157634
+RL_thigh/sine_0.5Hz,mean |power| (W),0.1621179857487637
+RL_thigh/sine_0.5Hz,amplitude ratio,0.9781816598888073
+RL_thigh/sine_0.5Hz,delay (ms),41.160514119610184
+RL_thigh/sine_1Hz,tracking RMS (rad),0.027393132593638625
+RL_thigh/sine_1Hz,torque RMS (N*m),0.6415110732918728
+RL_thigh/sine_1Hz,mean |power| (W),0.3286104670491522
+RL_thigh/sine_1Hz,amplitude ratio,0.9926801683825978
+RL_thigh/sine_1Hz,delay (ms),35.0657571579132
+RL_thigh/sine_2Hz,tracking RMS (rad),0.04799742914553862
+RL_thigh/sine_2Hz,torque RMS (N*m),0.8820810102740823
+RL_thigh/sine_2Hz,mean |power| (W),0.8157910504083578
+RL_thigh/sine_2Hz,amplitude ratio,1.044062764295403
+RL_thigh/sine_2Hz,delay (ms),33.75899663914351
+RL_thigh/sine_4Hz,tracking RMS (rad),0.11194395824105918
+RL_thigh/sine_4Hz,torque RMS (N*m),2.6690336989901895
+RL_thigh/sine_4Hz,mean |power| (W),5.080104093454256
+RL_thigh/sine_4Hz,amplitude ratio,1.1493952616692702
+RL_thigh/sine_4Hz,delay (ms),41.14858809357652
+RL_calf/step+,tracking RMS (rad),0.023827654619510218
+RL_calf/step+,torque RMS (N*m),0.5307663138685345
+RL_calf/step+,mean |power| (W),0.19988777624887522
+RL_calf/step+,rise time (ms),45.99999999999227
+RL_calf/step+,overshoot (%),2.5462169613303276
+RL_calf/step+,final error (rad),0.0030131333333331956
+RL_calf/step-,tracking RMS (rad),0.025333808549051588
+RL_calf/step-,torque RMS (N*m),0.5532025187990359
+RL_calf/step-,mean |power| (W),0.19840102009116078
+RL_calf/step-,rise time (ms),45.99999999999227
+RL_calf/step-,overshoot (%),2.868330343284553
+RL_calf/step-,final error (rad),0.00560179999999999
+RL_calf/sine_0.5Hz,tracking RMS (rad),0.014506631449099406
+RL_calf/sine_0.5Hz,torque RMS (N*m),0.27940645946598924
+RL_calf/sine_0.5Hz,mean |power| (W),0.06544930144739945
+RL_calf/sine_0.5Hz,amplitude ratio,0.9843417397644946
+RL_calf/sine_0.5Hz,delay (ms),41.33504251558938
+RL_calf/sine_1Hz,tracking RMS (rad),0.023395665796609993
+RL_calf/sine_1Hz,torque RMS (N*m),0.3013947963787967
+RL_calf/sine_1Hz,mean |power| (W),0.14722913901634666
+RL_calf/sine_1Hz,amplitude ratio,0.9843012907766988
+RL_calf/sine_1Hz,delay (ms),34.83315356782765
+RL_calf/sine_2Hz,tracking RMS (rad),0.041852116815042945
+RL_calf/sine_2Hz,torque RMS (N*m),0.42289133582187294
+RL_calf/sine_2Hz,mean |power| (W),0.4042098748564021
+RL_calf/sine_2Hz,amplitude ratio,0.9834130227920741
+RL_calf/sine_2Hz,delay (ms),31.950935797252495
+RL_calf/sine_4Hz,tracking RMS (rad),0.0803216937477043
+RL_calf/sine_4Hz,torque RMS (N*m),1.1002753330057786
+RL_calf/sine_4Hz,mean |power| (W),1.8128662520431926
+RL_calf/sine_4Hz,amplitude ratio,0.9538625373567202
+RL_calf/sine_4Hz,delay (ms),32.00825048622506
